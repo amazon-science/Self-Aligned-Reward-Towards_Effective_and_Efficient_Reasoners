@@ -168,7 +168,7 @@ opentelemetry-sdk==1.26.0
 opentelemetry-semantic-conventions==0.47b0
 opentelemetry-semantic-conventions-ai==0.4.9
 optree==0.15.0
-orjson==3.10.18
+orjson==3.11.6
 outlines==0.1.11
 outlines_core==0.1.26
 packaging==25.0
