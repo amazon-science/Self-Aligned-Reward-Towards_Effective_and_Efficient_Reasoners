@@ -222,7 +222,7 @@ rapidfuzz==2.15.1
 ray==2.46.0
 referencing==0.36.2
 regex==2024.11.6
-requests==2.32.3
+requests==2.33.0
 rich==14.0.0
 rich-toolkit==0.14.6
 rpds-py==0.25.1
