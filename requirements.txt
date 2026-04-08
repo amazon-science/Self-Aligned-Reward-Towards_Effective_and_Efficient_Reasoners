@@ -265,7 +265,7 @@ torchdata==0.11.0
 torchprofile==0.0.4
 torchvision==0.21.0
 tqdm==4.67.1
-transformers==4.51.1
+transformers==5.0.0rc3
 triton==3.2.0
 typer==0.15.4
 typing-inspection==0.4.1
