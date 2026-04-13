@@ -178,7 +178,7 @@ partial-json-parser==0.2.1.1.post5
 peft==0.15.2
 pexpect
 pickleshare
-pillow==11.3.0
+pillow==12.2.0
 platformdirs
 pluggy==1.6.0
 pre_commit==4.2.0
