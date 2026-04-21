@@ -212,7 +212,7 @@ pytest-cov==6.1.1
 pytest-mock==3.14.1
 pytest-random-order==1.1.1
 python-dateutil==2.9.0.post0
-python-dotenv==1.1.0
+python-dotenv==1.2.2
 python-json-logger==3.3.0
 python-multipart==0.0.20
 pytz==2025.2
